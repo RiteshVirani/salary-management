@@ -2,3 +2,9 @@
 .env
 .env.*
 !.env.example
+/backend/.bundle/
+/backend/config/master.key
+/backend/log/
+/backend/tmp/
+/backend/public/assets/
+/backend/public/index.html
