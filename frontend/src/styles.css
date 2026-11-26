@@ -1,0 +1,43 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #192339;
+  background: #f5f7fa;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #192c43; color: white; }
+main, .site-header { max-width: 72rem; margin: auto; padding: 1rem 1.25rem; }
+.site-header, .page-title, .pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+nav, .actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+nav button { background: transparent; color: white; border-color: #8093ac; }
+nav button:hover, nav button[aria-pressed="true"] { background: #374e69; }
+h1 { margin: 1rem 0; font-size: 1.8rem; }
+h2 { margin-top: 0; font-size: 1.2rem; }
+.panel { background: white; border: 1px solid #d7dfe9; border-radius: 0.65rem; padding: 1rem; margin-bottom: 1rem; }
+.filters, .form-fields { display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 1rem; align-items: end; }
+.filters label, .field { display: grid; gap: 0.3rem; }
+.field { min-width: min(15rem, 100%); align-self: start; }
+fieldset { padding: 0; margin: 0; border: 0; min-width: 0; }
+button, input, select { font: inherit; padding: 0.5rem 0.65rem; border: 1px solid #a0aebe; border-radius: 0.35rem; }
+button { cursor: pointer; background: white; color: inherit; }
+button:hover { background: #edf2fa; }
+button:disabled { opacity: 0.55; cursor: default; }
+.primary { background: #245497; color: white; border-color: #245497; }
+.primary:hover { background: #1a417a; }
+:focus-visible { outline: 3px solid #598ccd; outline-offset: 2px; }
+.table-scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+caption { text-align: left; padding: 0.5rem 0; }
+th, td { padding: 0.65rem; border-bottom: 1px solid #e1e8f1; text-align: left; }
+th { background: #f1f5fa; }
+.amount { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pagination { margin-top: 0.9rem; }
+.notice { background: #e0f4e6; padding: 0.75rem; border-radius: 0.35rem; }
+.error { color: #a2282c; }
